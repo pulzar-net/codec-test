@@ -29,7 +29,7 @@ export interface Vector {
   lnsInput?: boolean;
 }
 
-/** A Pulzar tests.json entry. */
+/** A Pulzr tests.json entry. */
 export interface PulzarVector {
   name: string;
   fPort?: number;
@@ -334,7 +334,7 @@ export function judge(vector: Vector, out: string | undefined, threw: string | u
   return result;
 }
 
-/** One vector (normalized, or a Pulzar tests.json entry) in a fresh sandbox. */
+/** One vector (normalized, or a Pulzr tests.json entry) in a fresh sandbox. */
 export async function runVector(source: string, vector: Vector | PulzarVector, options: RunOptions = {}): Promise<TestResult> {
   const lns = options.lns ?? 'chirpstack';
   try {

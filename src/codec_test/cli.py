@@ -1,6 +1,6 @@
 """codec-test [--lns chirpstack|tts] [--json] [CODEC.js] TESTS...
 
-TESTS are tests.json (Pulzar), chirpstack-device-profiles test_decode_*.json
+TESTS are tests.json (Pulzr), chirpstack-device-profiles test_decode_*.json
 / test_encode_*.json, or lorawan-devices *-codec.yaml, in any mix. Without
 CODEC.js each file names its own: decoder.js beside tests.json, <codec>.js
 beside test_decode_<codec>.json, the yaml's fileName.
